@@ -3,7 +3,6 @@
 _Criar banco tabelas para o banco, criar automaticamente migrations_
 
 `php artisan make:model Post -m`
-
+//Criação de model Post (-m cria a migration automaticamente)
 ***
 
-//Criação de model Post (-m cria a migration automaticamente)
